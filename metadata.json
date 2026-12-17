@@ -1,0 +1,6 @@
+{
+  "name": "QueryOpt — Database Query Optimization Simulator",
+  "description": "Interactive Dynamic Programming join-ordering simulator with step-by-step DP tracing, join graph & tree visualization, and cost comparison analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
